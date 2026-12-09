@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\LayoutPanelController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [LayoutPanelController::class, 'index'])->name('layout');
