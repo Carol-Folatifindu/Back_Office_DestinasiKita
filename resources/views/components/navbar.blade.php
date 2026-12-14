@@ -48,7 +48,7 @@
                      </div>
                      <ul class="py-1.5" role="none">
                         <li>
-                           <a href="#"
+                           <a href="{{ route('dashboard') }}"
                               class="flex items-center gap-2.5 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition"
                               role="menuitem">
                               <span>Dashboard</span>
