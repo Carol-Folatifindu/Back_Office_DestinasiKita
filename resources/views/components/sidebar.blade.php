@@ -3,7 +3,7 @@
       <div class="px-3 pb-4 overflow-y-auto bg-slate-900">
          <ul class="space-y-2">
             <li>
-               <a href="#" class="flex items-center p-2.5 rounded-lg group transition duration-150 {{ request()->routeIs('dashboard') ? 'bg-emerald-600 text-emerald-50 font-semibold shadow-sm' : 'text-slate-300 font-medium hover:bg-slate-800 hover:text-emerald-300' }}">
+               <a href="{{ route('dashboard') }}" class="flex items-center p-2.5 rounded-lg group transition duration-150 {{ request()->routeIs('dashboard') ? 'bg-emerald-600 text-emerald-50 font-semibold shadow-sm' : 'text-slate-300 font-medium hover:bg-slate-800 hover:text-emerald-300' }}">
                   <svg class="w-5 h-5 transition duration-75 {{ request()->routeIs('dashboard') ? 'text-emerald-200' : 'text-slate-400 group-hover:text-emerald-400' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 22 21">
                      <path fill-rule="evenodd" d="M11.293 3.293a1 1 0 0 1 1.414 0l6 6 2 2a1 1 0 0 1-1.414 1.414L19 12.414V19a2 2 0 0 1-2 2h-3a1 1 0 0 1-1-1v-3h-2v3a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2v-6.586l-.293.293a1 1 0 0 1-1.414-1.414l2-2 6-6Z" clip-rule="evenodd"/>
                   </svg>
@@ -11,11 +11,11 @@
                </a>
             </li>
             <li>
-               <a href="#" class="flex items-center p-2.5 rounded-lg group transition duration-150 {{ request()->routeIs('customer.*') ? 'bg-emerald-600 text-emerald-50 font-semibold shadow-sm' : 'text-slate-300 font-medium hover:bg-slate-800 hover:text-emerald-300' }}">
-                  <svg class="shrink-0 w-5 h-5 transition duration-75 {{ request()->routeIs('customer.*') ? 'text-emerald-200' : 'text-slate-400 group-hover:text-emerald-400' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 18">
+               <a href="{{ route('customers.index') }}" class="flex items-center p-2.5 rounded-lg group transition duration-150 {{ request()->routeIs('customers.*') ? 'bg-emerald-600 text-emerald-50 font-semibold shadow-sm' : 'text-slate-300 font-medium hover:bg-slate-800 hover:text-emerald-300' }}">
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 {{ request()->routeIs('customers.*') ? 'text-emerald-200' : 'text-slate-400 group-hover:text-emerald-400' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 18">
                      <path d="M14 2a3.963 3.963 0 0 0-1.4.267 6.439 6.439 0 0 1-1.331 6.638A4 4 0 1 0 14 2Zm1 9h-1.264A6.957 6.957 0 0 1 15 15v2a2.97 2.97 0 0 1-.184 1H19a1 1 0 0 0 1-1v-1a5.006 5.006 0 0 0-5-5ZM6.5 9a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9ZM8 10H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5Z"/>
                   </svg>
-                  <span class="flex-1 whitespace-nowrap transition-all duration-150 {{ request()->routeIs('customer.*') ? 'ms-3.5 tracking-wide text-emerald-50' : 'ms-3 group-hover:ms-3.5' }}">Customer</span>
+                  <span class="flex-1 whitespace-nowrap transition-all duration-150 {{ request()->routeIs('customers.*') ? 'ms-3.5 tracking-wide text-emerald-50' : 'ms-3 group-hover:ms-3.5' }}">Customer</span>
                </a>
             </li>
             <li>
